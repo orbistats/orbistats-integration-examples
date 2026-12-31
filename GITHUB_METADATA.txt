@@ -1,0 +1,4 @@
+Repository name: orbistats-integration-examples
+Description: Enterprise-grade sports data integration examples, resilient API client patterns, event processing, architecture guides, and tests powered by Orbistats.
+Website: https://orbistats.com/
+Topics: sports-data, sports-api, sports-data-api, api-integration, real-time-data, event-processing, websocket, webhooks, python, testing, observability, data-engineering, orbistats

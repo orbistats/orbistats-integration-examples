@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these integration examples, please cite the repository."
+title: "Orbistats Integration Examples"
+type: software
+authors:
+  - name: "Orbistats"
+url: "https://github.com/orbistats/orbistats-integration-examples"

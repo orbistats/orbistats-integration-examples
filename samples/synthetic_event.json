@@ -1,0 +1,11 @@
+{
+  "_notice": "SYNTHETIC EDUCATIONAL DATA — not a real match, provider response, or Orbistats schema",
+  "illustrative_event_id": "synthetic-event-0001",
+  "illustrative_kind": "score_changed",
+  "illustrative_received_at": "2030-01-01T12:00:00Z",
+  "illustrative_payload": {
+    "display_label": "Example fixture",
+    "home_value": 1,
+    "away_value": 0
+  }
+}
